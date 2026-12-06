@@ -1,12 +1,12 @@
 {
-  "lastUpdated": "2026-12-06T15:05:55.494Z",
+  "lastUpdated": "2026-12-06T22:23:32.140Z",
   "eventStartDate": "2026-05-22",
   "eventEndDate": "2026-05-31",
   "stats": {
     "totalContributors": 65,
     "totalPrsMerged": 242,
     "totalPrsOpened": 0,
-    "totalIssuesClosed": 1192,
+    "totalIssuesClosed": 1191,
     "totalIssuesOpened": 0,
     "daysElapsed": 10,
     "daysRemaining": 0
@@ -21,10 +21,10 @@
         "Asrani-Aman",
         "aryan7071"
       ],
-      "totalScore": 501,
+      "totalScore": 500,
       "totalPrsMerged": 41,
       "totalPrsOpened": 0,
-      "totalIssuesClosed": 378,
+      "totalIssuesClosed": 377,
       "totalIssuesOpened": 0
     },
     {
@@ -125,10 +125,10 @@
       "prsOpened": 0,
       "prsMerged": 9,
       "issuesOpened": 0,
-      "issuesClosed": 291,
-      "issuesPrClosedScore": 291,
+      "issuesClosed": 290,
+      "issuesPrClosedScore": 290,
       "prsMergedScore": 27,
-      "score": 318,
+      "score": 317,
       "activityLevel": "High",
       "dailyActivity": [
         {
@@ -160,8 +160,8 @@
           "prsOpened": 0,
           "prsMerged": 2,
           "issuesOpened": 0,
-          "issuesClosed": 139,
-          "score": 145
+          "issuesClosed": 138,
+          "score": 144
         },
         {
           "date": "2026-05-26",
@@ -1945,14 +1945,6 @@
           "type": "issue_closed",
           "title": "fix/ReadtimeoutError",
           "url": "https://github.com/CircuitVerse/CircuitVerse/pull/6459",
-          "repo": "CircuitVerse/CircuitVerse",
-          "date": "2026-05-25",
-          "points": 1
-        },
-        {
-          "type": "issue_closed",
-          "title": "Fix: Navbar Features link not navigating to homepage section",
-          "url": "https://github.com/CircuitVerse/CircuitVerse/pull/6440",
           "repo": "CircuitVerse/CircuitVerse",
           "date": "2026-05-25",
           "points": 1
@@ -12014,8 +12006,8 @@
       "prsOpened": 0,
       "prsMerged": 24,
       "issuesOpened": 0,
-      "issuesClosed": 233,
-      "score": 305
+      "issuesClosed": 232,
+      "score": 304
     },
     {
       "date": "2026-05-26",
